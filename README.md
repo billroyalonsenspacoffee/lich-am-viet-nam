@@ -12,6 +12,15 @@ Chép thư mục `src/` vào dự án, hoặc cài từ GitHub:
 npm install github:billroyalonsenspacoffee/lich-am-viet-nam
 ```
 
+Hoặc dùng thẳng trên trình duyệt qua jsDelivr, không cần cài:
+
+```html
+<script type="module">
+  import { duongSangAm } from 'https://cdn.jsdelivr.net/gh/billroyalonsenspacoffee/lich-am-viet-nam@main/src/index.js';
+  console.log(duongSangAm(6, 2, 2027)); // Mùng 1 Tết Đinh Mùi
+</script>
+```
+
 ## Dùng
 
 ```js
