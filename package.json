@@ -1,0 +1,15 @@
+{
+  "name": "lich-am-viet-nam",
+  "version": "1.0.0",
+  "description": "Lịch âm Việt Nam (âm dương lịch, múi giờ UTC+7): đổi ngày âm dương, tháng nhuận, can chi, 24 tiết khí. Tính theo công thức thiên văn của Jean Meeus, không phụ thuộc thư viện ngoài.",
+  "type": "module",
+  "main": "src/index.js",
+  "exports": { ".": "./src/index.js", "./thien-van": "./src/thien-van.js" },
+  "files": ["src", "README.md", "LICENSE"],
+  "scripts": { "test": "node test/meeus.test.mjs && node test/kiem-tra.test.mjs" },
+  "keywords": ["lich am", "am lich", "lịch âm", "lịch vạn niên", "vietnamese lunar calendar", "can chi", "tiet khi", "tet"],
+  "homepage": "https://thientuvi.com/lich-am-cho-website.html",
+  "author": "Thiên Tử Vi (https://thientuvi.com)",
+  "license": "MIT",
+  "engines": { "node": ">=16" }
+}
