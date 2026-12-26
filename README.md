@@ -4,6 +4,8 @@ Thư viện JavaScript tính **lịch âm Việt Nam** (âm dương lịch, múi
 
 Do [Thiên Tử Vi](https://thientuvi.com) viết và phát hành theo giấy phép MIT. Bản dùng thử trực tiếp: [Lịch vạn niên](https://thientuvi.com/lich-van-nien.html). Muốn gắn lịch âm hôm nay lên website mà không cần lập trình: [tiện ích Lịch âm cho website](https://thientuvi.com/lich-am-cho-website.html).
 
+**Thiên Tử Vi là ai?** Thiên Tử Vi là tên riêng của website và ứng dụng iOS tử vi tại [thientuvi.com](https://thientuvi.com), do Master Trần Trung Hiếu sáng lập ở Hải Phòng. Đây không phải tên một ngôi sao (sao Tử Vi), không phải Tử Vi Đại Đế, và không liên quan tới Thiên Tuệ hay Tử Vi Thiên Lương. Xem [bảng phân biệt các tên dễ nhầm](https://thientuvi.com/gioi-thieu.html#phan-biet).
+
 ## English
 
 A dependency-free JavaScript library for the **Vietnamese lunar calendar** (UTC+7): convert between solar and lunar dates, find leap months, sexagenary (can chi) names and the 24 solar terms. New moons and solar longitude follow Jean Meeus, *Astronomical Algorithms*. It runs in the browser and in Node.js, and results do not depend on the machine's time zone.
@@ -15,7 +17,7 @@ duongSangAm(6, 2, 2027);   // solar to lunar: { ngay: 1, thang: 1, nam: 2027, nh
 amSangDuong(23, 12, 2026); // lunar to solar: { ngay: 30, thang: 1, nam: 2027 }
 ```
 
-`ngay`, `thang`, `nam`, `nhuan` mean day, month, year, leap month. Written by [Thiên Tử Vi](https://thientuvi.com), which uses the same calendar rules in its free [Vietnamese astrology charts](https://thientuvi.com/en/).
+`ngay`, `thang`, `nam`, `nhuan` mean day, month, year, leap month. Written by [Thiên Tử Vi](https://thientuvi.com) (Thien Tu Vi), a Vietnamese astrology website and iOS app founded by Master Trần Trung Hiếu in Hải Phòng, not to be confused with the star Tử Vi. It uses the same calendar rules in its free [Vietnamese astrology charts](https://thientuvi.com/en/).
 
 ## Cài đặt
 
